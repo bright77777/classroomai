@@ -60,6 +60,7 @@ backend/alembic/versions/__pycache__/
 
 # --- Node / frontend ---
 node_modules/
+*/node_modules
 .pnp
 .pnp.js
 .yarn/
@@ -139,3 +140,4 @@ desktop.ini
 *.orig
 *.pid
 .eslintcache
+.
