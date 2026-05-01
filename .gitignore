@@ -1,0 +1,141 @@
+# --- Secrets & local env ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtualenvs
+venv/
+.venv/
+env/
+*/env
+ENV/
+.python-version
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+coverage.xml
+*.cover
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.dmypy.json
+
+# Alembic — keep migration scripts, ignore local artifacts
+backend/alembic/versions/__pycache__/
+
+# --- Node / frontend ---
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+.npm/
+
+# Build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Vision / ML model caches ---
+# Heavy model weights downloaded at runtime — never commit
+.deepface/
+~/.deepface/
+.insightface/
+.cache/
+*.pb
+*.tflite
+*.onnx
+*.pt
+*.pth
+*.h5
+*.weights
+mediapipe_models/
+
+# --- Databases / data dumps ---
+*.sqlite
+*.sqlite3
+*.db
+postgres-data/
+pgdata/
+redis-data/
+data/
+
+# --- Reports & uploads (runtime artifacts) ---
+backend/reports/
+backend/uploads/
+backend/storage/
+backend/tmp/
+backend/scripts/__pycache__/
+
+# --- Docker / Compose volumes ---
+docker-volumes/
+.docker/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude Code / agents ---
+.claude/
+.aider*
+.cursor/
+
+# --- Misc ---
+*.bak
+*.tmp
+*.orig
+*.pid
+.eslintcache
